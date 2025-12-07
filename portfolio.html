@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio - Mahmoud Hany</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+
+<body>
+
+    <div id="particles-js"></div>
+
+    <nav>
+        <div class="logo">Portfolio</div>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+        </ul>
+    </nav>
+
+    <section id="portfolio">
+        <h2>Cybersecurity Projects</h2>
+
+        <div class="project">
+            <h3>TryHackMe – Rooting “VulnNet: Node”</h3>
+            <p>
+                اختبار اختراق كامل لخادم NodeJS يحتوي على misconfigured API → ثم privilege escalation عبر SUID binary.
+                المشروع تضمن scanning – enumeration – token hijacking – escalation to root.
+            </p>
+            <a class="btn-contact" href="https://tryhackme.com" target="_blank">Open Lab</a>
+        </div>
+
+        <div class="project">
+            <h3>Hack The Box – Machine: “Blue” (EternalBlue Exploit)</h3>
+            <p>
+                استغلال ثغرة MS17-010 (EternalBlue) لاختراق Windows 7، ثم تنفيذ shell ورفع الصلاحيات.  
+                واحد من أشهر الـ exploit labs لتعلم الـ SMB exploitation.
+            </p>
+            <a class="btn-contact" href="https://www.hackthebox.com" target="_blank">Open Machine</a>
+        </div>
+
+        <div class="project">
+            <h3>TryHackMe – “Kenobi” Server Takeover</h3>
+            <p>
+                استغلال SMB وNFS وSSH للوصول إلى النظام، ثم قراءة ملفات حساسة والـ privilege escalation باستخدام PATH hijacking.
+            </p>
+            <a class="btn-contact" href="https://tryhackme.com" target="_blank">Open Lab</a>
+        </div>
+
+        <div class="project">
+            <h3>VulnHub – “DC-1” WordPress Exploitation</h3>
+            <p>
+                اختراق VM تحتوي على WordPress عبر weak credentials ثم رفع الصلاحيات باستخدام dirtycow exploit.
+                مع خطوات manual enumeration.
+            </p>
+            <a class="btn-contact" href="https://www.vulnhub.com" target="_blank">Open VM</a>
+        </div>
+
+        <div class="project">
+            <h3>Hack The Box – Machine: “Lame” (FTP + Samba Exploit)</h3>
+            <p>
+                تحليل البروتوكولات، استغلال ثغرة samba 3.0.20 وتحويلها إلى shell ثم رفع الصلاحيات.
+                أول ماكنة مناسبة لمستوى beginner→intermediate في الـ exploitation.
+            </p>
+            <a class="btn-contact" href="https://www.hackthebox.com" target="_blank">Open Machine</a>
+        </div>
+
+        <div class="project">
+            <h3>TryHackMe – “Internal” AD Enumeration</h3>
+            <p>
+                تجربة كاملة على Active Directory: enumeration – SMB shares – user discovery – credential reuse – admin takeover.
+            </p>
+            <a class="btn-contact" href="https://tryhackme.com" target="_blank">Open Lab</a>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Mahmoud Hany</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
